@@ -1,0 +1,33 @@
+ok    Lemma 1: largest integral found 6.9, proved bound C_0 = 367.5
+ok    control: without the denominator the integrals grow like 2 pi log(1/x) as x -> 0: 17, 31, 46, 60, 74
+ok    Lemma 4, counting argument: 209 weight systems, no violation
+ok    control: with sqrt(p+1)/2 in place of sqrt(p+1)+1 there are 23 violations
+      slit square N=3: log(1/eps) =   11.53  length =  1.124  length/log^(1/2) = 0.331  length/log^(2/5) = 0.423  length/log = 0.0975
+      slit square N=4: log(1/eps) =   25.61  length =  1.863  length/log^(1/2) = 0.368  length/log^(2/5) = 0.509  length/log = 0.0728
+      slit square N=5: log(1/eps) =   45.97  length =  2.707  length/log^(1/2) = 0.399  length/log^(2/5) = 0.585  length/log = 0.0589
+      slit square N=6: log(1/eps) =   72.58  length =  3.602  length/log^(1/2) = 0.423  length/log^(2/5) = 0.649  length/log = 0.0496
+      slit square N=7: log(1/eps) =  105.44  length =  4.528  length/log^(1/2) = 0.441  length/log^(2/5) = 0.703  length/log = 0.0429
+      slit square N=8: log(1/eps) =  144.62  length =  5.540  length/log^(1/2) = 0.461  length/log^(2/5) = 0.758  length/log = 0.0383
+      slit square N=9: log(1/eps) =  189.82  length =  6.498  length/log^(1/2) = 0.472  length/log^(2/5) = 0.797  length/log = 0.0342
+      slit square N=10: log(1/eps) =  241.22  length =  7.465  length/log^(1/2) = 0.481  length/log^(2/5) = 0.832  length/log = 0.0309
+ok    Proposition 9: log(1/eps) <= 12 N^2 and length >= (N-2)^2/N
+ok    control: the square without slits is crossed with length 0.50 < (N-2)^2/N for N = 10
+ok    Theorem 2, slit squares (area 1): length/(1+log(1/eps))^(1/2) stays between 0.318 and 0.480
+ok    control: with the exponent 2/5 the quotient grows, with the exponent 1 it decreases
+ok    Theorem 2, rectangles L x 1, L = 2, 4, 8, 16: length/(area (1+log(1/eps)))^(1/2) = 0.452, 0.510, 0.538, 0.552
+ok    control: with the diameter in place of the root of the area the quotient decreases: 0.286, 0.247, 0.189, 0.138
+      spiral N=1: log(1/u(0)) =    7.40 =  7.40 N^2, shortest crossing   1.36, 4 pi (N-1) = 0.00
+      spiral N=2: log(1/u(0)) =  103.36 = 25.84 N^2, shortest crossing  15.37, 4 pi (N-1) = 12.57
+      spiral N=3: log(1/u(0)) =  282.39 = 31.38 N^2, shortest crossing  30.53, 4 pi (N-1) = 25.13
+      spiral N=4: log(1/u(0)) =  529.92 = 33.12 N^2, shortest crossing  45.96, 4 pi (N-1) = 37.70
+ok    Lemma 6: log(1/u(0)) <= C N^2
+ok    control: if the first turn is closed, u(0) = 0.0e+00 and the bound of Lemma 6 fails
+ok    control: the quotient of log(1/u(0)) by N more than doubles from N = 2 to N = 4
+ok    the quotient by N^2 is bounded above and below for N = 2, 3, 4
+ok    Lemma 8: shortest crossing >= 4 pi (N-1)
+ok    control: a spiral with a radial gap is crossed with length 1.00 < 8 pi
+ok    Lemma 7 (a), (b), (d) for the segment [2,3], d = 1, 2, 3 and m = 1, 2, 3, 5
+ok    control: with j = 1 in place of j = ceil(log 8m) the bound (a) fails for m = 5: max log|Q| = 0.40
+ok    control: on |z| = 5 in place of |z| = 150 the bound (d) fails for d = 1, m = 5: min log|Q| = -0.33
+ok    control: with (B|z|)^(m+1) in place of (B|z|)^m the bound (b) fails
+0 failures, 1 s
