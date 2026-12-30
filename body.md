@@ -16,7 +16,7 @@ For finite order this is `O(r√(log r))`.
 
 ## Known
 
-- `log M = O(log² r)`: almost every ray works (Hayman 1960).
+- `log M = O(log² r)`: a ray can be chosen (Hayman 1960).
 - Order `ρ`: `O(r^{1+ρ/2+ε})` to the first point on `|z| = r` (Zhang Guanghou, also written Chang Kuan-heo, 1977); order zero: `O(r^{1+ε})` (Toppila 1984).
 - All `f`: `O(M(r)^ε)` (Lewis, Rossi and Weitsman 1984; Wu 1985).
 - All `f`: `O(r√(log M(16r)))` (A. Henriksson, Zenodo 24968927, 2026) and `o(r√(log r · log M)(log log r)^{1/2+ε})` (S. Benson, repository Svyable/erdos-1115, 2026).

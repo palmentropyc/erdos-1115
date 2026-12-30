@@ -11,7 +11,8 @@ precise question was answered, **no**, by **A. A. Gol'dberg and A. E. Eremenko**
 finite order, and independently, with examples of order zero, by **S. Toppila**
 (Ann. Acad. Sci. Fenn. 5 (1980) 13–15). Both papers have examples with
 `log M(r) = O(φ(r) log² r)` for any given `φ → ∞`. For `log M(r) = O(log² r)`
-Hayman (1960) had proved that almost every ray works.
+Hayman (1960) had proved that `γ` can be chosen as a ray (as reported in Hayman and
+Lingham, arXiv 1809.07200; the paper of 1960 was not opened).
 
 Upper bounds known to us, for one path and all large `r`:
 
@@ -86,7 +87,7 @@ satisfies `ℓ_γ(r_k) ≥ c √δ r_k √(log log M(K r_k))` for every fixed `K
 So among bounds in terms of `r` and `M`, `r √(log log M)` has the correct order
 for functions of each finite positive order, and it is still correct, up to the
 factor `√δ`, for functions of order zero with `log M = O((log r)^{2+δ})`. (When
-`log M(r) = O((log r)^2)`, Hayman proved that almost every ray works.)
+`log M(r) = O((log r)^2)`, Hayman proved that a ray can be chosen.)
 
 ---
 
